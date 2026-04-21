@@ -50,6 +50,7 @@ Custom facial recognition system built using Ultralytics YOLOv12, trained on a p
 ### D. Create/Arrange to the Project Structure
 Organize the exported files into the YOLO layout and split into train/val/test (e.g., 70/20/10):
 
+```text
 facial-recognition/
 ├── dataset/
 │   ├── images/
@@ -60,6 +61,7 @@ facial-recognition/
 │       ├── train/      # matching .txt labels for train images
 │       ├── val/        # matching .txt labels for val images
 │       └── test/       # matching .txt labels for test images
+```
 
 ### F. Create the Dataset YAML
 Follow the structure of the YAML in Repo
